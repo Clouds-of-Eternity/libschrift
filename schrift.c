@@ -264,6 +264,11 @@ void sft_freefont(SFT_Font *font)
 	free(font);
 }
 
+int sft_get_font_em_size(SFT_Font *font)
+{
+	return font->unitsPerEm;
+}
+
 int sft_lmetrics(const SFT *sft, SFT_LMetrics *metrics)
 {
 	double factor;
